@@ -1,0 +1,153 @@
+/* Reset default margin/padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff5f8;
+    color: #333;
+}
+
+/* Header styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffe6ec;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+    height: 100px;
+    width: auto;
+}
+
+/* Nav Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #d63384;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #a61e4d;
+}
+
+/* Main background */
+.background-image {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.background-image img.background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.2;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Search Box */
+.search-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 10px;
+    position: relative;
+}
+
+.search-icon {
+    font-size: 22px;
+    color: #d63384;
+    animation: bounce 1s infinite;
+}
+
+.search-container input[type="text"] {
+    padding: 8px 12px;
+    width: 250px;
+    border: 2px solid #d63384;
+    border-radius: 20px;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Main heading & paragraph */
+main h1 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 2.5rem;
+    color: #b30059;
+}
+
+main p {
+    text-align: center;
+    font-size: 18px;
+    margin: 20px auto;
+    width: 60%;
+}
+
+/* Bombata Text Image */
+main img[alt="Bombata Logo"] {
+    display: block;
+    margin: 30px auto;
+    height: auto;
+    width: 300px;
+    filter: drop-shadow(2px 2px 2px #f8d7da);
+}
+
+/* Footer Styling */
+footer {
+    background-color: #fff0f5;
+    padding: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-top: 50px;
+    border-top: 2px solid #ff99cc;
+}
+
+footer nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: #cc0066;
+}
+
+footer nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Animation */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
